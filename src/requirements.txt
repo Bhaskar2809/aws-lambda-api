@@ -1,0 +1,1 @@
+# Add runtime dependencies for the Lambda here (boto3 is already provided by AWS).
